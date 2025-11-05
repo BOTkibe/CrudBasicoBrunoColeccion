@@ -1,0 +1,24 @@
+meta {
+  name: Actualizar
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:8080/api/users/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "nombre": "Juan Pérez Actualizado",
+      "email": "juan@example.com",
+      "edad": 31,
+      "ciudad": "Guadalajara"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
